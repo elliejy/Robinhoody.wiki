@@ -25,6 +25,9 @@
 | ticker       | string    | not null, indexed, unique |
 | crated_at    | datetime  | not null                  |
 | updated_at   | dataetime | not null                  |
+| about        | text      |                           |
+| image_url    | string    |                           |
+
 
 * index on ticker, unique: true
 * index on company_name
