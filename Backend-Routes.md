@@ -2,17 +2,17 @@
 * <code>GET /</code> <code>StaticPagesController#root</code>
 ## API Endpoints
 ### <code>users</code>
-* <code>GET /api/users</code> - returns the user information of displayed chirps and for the User Search feature
+* <code>GET /api/users/:id</code> - returns the user information 
 * <code>POST /api/users</code> - sign up
 ### <code>session</code>
-* POST /api/session - log in
-* DELETE /api/session - log out
-### <code>chirps</code>
-* GET /api/chirps - returns relevant chirps (filtered by data/params)
-* GET /api/chirps/:id - returns chirp
-* POST /api/chirps - creates a chirp
-* PATCH /api/chirps/:id - edit a chirp
-* DELETE /api/chirps/:id - remove a chirp
-### <code>likes</code>
-* POST /api/chirps/:chirp_id/likes - like a chirp
-* DELETE /api/chirps/:chirp_id/likes - unlike a chirp
+* <code>POST /api/session</code> - log in
+* <code>DELETE /api/session</code> - log out
+### <code>watchlist</code>
+* <code>GET /api/watchlist</code> - returns a default watchlist for a loggedout user
+* <code>GET /api/watchlist/:id</code> - returns a watchlist of a specific user
+* <code>POST /api/watchlist</code> - creates a new watchlist
+* <code>PATCH /api/watchlist/:id</code> - edit a watchlist
+* <code>DELETE /api/watchlist/:id</code> - remove a watchlist
+### <code>companies</code>
+* <code>GET /api/companies/:company_i/</code> - return a company page
+* <code>GET /api/companies</code> - returns an index page of all companies
