@@ -16,7 +16,7 @@ The following routes, defined in App, will render components between NavBar and 
   * ProfilePortfolioComponent
 * /users/watchlist/:companyId/edit
   * WatchList
-  * WatchListItem
+    * WatchListItem
 * /watchlist/new
   * WatchListForm
 * /companies/:companyId
@@ -24,4 +24,4 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /search
   * CompanyIndex
-  * CompanyIndexItem
+    * CompanyIndexItem
