@@ -6,12 +6,12 @@ Robinhoody offers a platform for users to create a portfolio of companies to inv
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating portfolio, etc.)
 ## 3. Dashboard + Portfolio
-* Logged in users can create portfolio
 * Users have a private dashboard
-* Users can view a default watchlist
+* Users can create a watchlist
 * Logged in users can edit watchlist
 ## 4. Watchlist
 * Logged in users can add a company to her/his watchlist
+* Logged out users will see a default list of watchlist
 ## 5. Asset/Stock Detail
 * Users can see each company's detailed page
 ## 6. Search company 
