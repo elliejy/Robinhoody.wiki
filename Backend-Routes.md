@@ -1,6 +1,6 @@
-# HTML
+## HTML
 * <code>GET /</code> <code>StaticPagesController#root</code>
-# API Endpoints
+## API Endpoints
 ### <code>users</code>
 * <code>GET /api/users</code> - returns the user information of displayed chirps and for the User Search feature
 * <code>POST /api/users</code> - sign up
