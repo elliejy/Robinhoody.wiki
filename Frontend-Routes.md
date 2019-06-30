@@ -1,27 +1,27 @@
 Our components are organized as follows:
 
 * `Root`
-  * <code>App</code>
-    * <code>NavBar
+  * `App`
+    * `NavBar
     * (main component goes here)
-    * <code>Footer</code>
+    * `Footer`
 
 The following routes, defined in App, will render components between NavBar and Footer.
-* <code>/</code>
-* <code>/login</code>
-  * <code>SessionForm</code>
-* <code>/signup</code>
-  * <code>SessionForm</code>
-* <code>/users/:userId</code>
-  * <code>ProfilePortfolioComponent</code>
-* <code>/users/watchlist/:companyId/edit</code>
-  * <code>WatchList</code>
-    * <code>WatchListItem</code>
-* <code>/watchlist/new</code>
-  * <code>WatchListForm</code>
-* <code>/companies/:companyId</code>
-  * <code>CompanyShow</code>
+* `/`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/users/:userId`
+  * `ProfilePortfolioComponent`
+* `/users/watchlist/:companyId/edit`
+  * `WatchList`
+    * `WatchListItem`
+* `/watchlist/new`
+  * `WatchListForm`
+* `/companies/:companyId`
+  * `CompanyShow`
 
 * /search
-  * <code>CompanyIndex</code>
-    * <code>CompanyIndexItem</code>
+  * `CompanyIndex`
+    * `CompanyIndexItem`
