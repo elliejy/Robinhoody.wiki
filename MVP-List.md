@@ -1,0 +1,18 @@
+Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+
+1. Hosting on Heroku
+2. New account creation, login, and guest/demo login
+Users can sign up, sign in, log out
+Users can use a demo login to try the site
+Users can't use certain features without logging in (creating portfolio, etc.)
+3. Dashboard + Portfolio
+Logged in users can create portfolio
+Users have a private dashboard
+Users can view a default watchlist
+Logged in users can edit watchlist
+4. Watchlist
+Logged in users can add a company to her/his watchlist
+5. Asset/Stock Detail
+Users can see each company's detailed page
+6. Search company 
+Users can search for companies through text to see that its detailed page
