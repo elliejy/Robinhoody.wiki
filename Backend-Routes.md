@@ -1,18 +1,18 @@
 ## HTML
-* <code>GET /</code> <code>StaticPagesController#root</code>
+* `GET /` `StaticPagesController#root`
 ## API Endpoints
-### <code>users</code>
-* <code>GET /api/users/:id</code> - returns the user information 
-* <code>POST /api/users</code> - sign up
-### <code>session</code>
-* <code>POST /api/session</code> - log in
-* <code>DELETE /api/session</code> - log out
-### <code>watchlist</code>
-* <code>GET /api/watchlist</code> - returns a default watchlist for a loggedout user
-* <code>GET /api/watchlist/:id</code> - returns a watchlist of a specific user
-* <code>POST /api/watchlist</code> - creates a new watchlist
-* <code>PATCH /api/watchlist/:id</code> - edit a watchlist
-* <code>DELETE /api/watchlist/:id</code> - remove a watchlist
-### <code>companies</code>
-* <code>GET /api/companies/:company_i/</code> - return a company page
-* <code>GET /api/companies</code> - returns an index page of all companies
+### `users`
+* `GET /api/users/:id` - returns the user information 
+* `POST /api/users` - sign up
+### `session`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+### `watchlist`
+* `GET /api/watchlist` - returns a default watchlist for a loggedout user
+* `GET /api/watchlist/:id` - returns a watchlist of a specific user
+* `POST /api/watchlist` - creates a new watchlist
+* `PATCH /api/watchlist/:id` - edit a watchlist
+* `DELETE /api/watchlist/:id` - remove a watchlist
+### `companies`
+* `GET /api/companies/:company_i/` - return a company page
+* `GET /api/companies` - returns an index page of all companies
