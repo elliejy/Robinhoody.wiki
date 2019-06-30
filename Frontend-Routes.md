@@ -1,7 +1,7 @@
 Our components are organized as follows:
 
-* <code>Root
-  * <code>App
+* <code>Root</code>
+  * <code>App</code>
     * NavBar
     * (main component goes here)
     * Footer
