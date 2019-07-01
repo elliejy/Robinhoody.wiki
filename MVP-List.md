@@ -1,4 +1,4 @@
-Robinhoody offers a platform for users to create a portfolio of companies to invest in their stocks and to monitor its performance over time. Publicly traded US companies have a detailed page with its stock price information. 
+Robinhoody offers a platform for users to create a portfolio of companies to invest and to monitor its performance over time. Publicly traded US companies have a detailed page with its stock price information. 
 
 ## 1. Hosting on Heroku
 ## 2. New account creation, login, and guest/demo login
