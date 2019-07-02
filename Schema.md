@@ -21,12 +21,10 @@
 |--------------|-----------|---------------------------|
 | id           | intger    | not null, primary key     |
 | company_name | string    | not null, indexed         |
-| unit_price   | decimal   | not null                  |
 | ticker       | string    | not null, indexed, unique |
-| crated_at    | datetime  | not null                  |
+| created_at   | datetime  | not null                  |
 | updated_at   | dataetime | not null                  |
 | about        | text      |                           |
-| image_url    | string    |                           |
 
 
 * index on ticker, unique: true
