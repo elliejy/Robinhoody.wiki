@@ -6,19 +6,16 @@
           id: 1, 
           userame: 'fancybanker',
           name: 'Elliot Humph', 
-          sessionToken: 'SOMNG#$^%$%#$'
        }, 
       2: {
           id: 2, 
           username: 'harold', 
           name: 'Ryan Mapa', 
-          sessionToken: '8203JSEFJLSJF'
        },
       3: {
           id: 3, 
           username: 'bronil',
           name: 'Ronil Stach',
-          sessionToken: 'DAJFKLaDJFKLAD'
       },
      companies: {
        1: {
@@ -63,6 +60,12 @@
             companyId: 1, 
             userId: 1, 
         },
-    }
+    }ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+  },
+  session: { currentUserId: 1 }
 }
 ```
