@@ -8,17 +8,14 @@ Our components are organized as follows:
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 * `/`
+  * `ProfilePortfolioComponent`
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/users/:userId`
-  * `ProfilePortfolioComponent`
 * `/users/watchlist/:companyId/edit`
   * `WatchList`
     * `WatchListItem`
-* `/watchlist/new`
-  * `WatchListForm`
 * `/companies/:companyId`
   * `CompanyShow`
 
