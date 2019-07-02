@@ -6,7 +6,7 @@ Our components are organized as follows:
     * (main component goes here)
     * `Footer`
 
-The following routes, defined in App, will render components between NavBar and Footer.
+The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 * `/`
 * `/login`
   * `SessionForm`
@@ -22,6 +22,6 @@ The following routes, defined in App, will render components between NavBar and 
 * `/companies/:companyId`
   * `CompanyShow`
 
-* /search
+* `/search`
   * `CompanyIndex`
     * `CompanyIndexItem`
