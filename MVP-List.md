@@ -1,7 +1,7 @@
 Robinhoody offers a platform for users to create a portfolio of companies to invest and to monitor its performance over time. Publicly traded US companies have a detailed page with its stock price information. 
 
 ## 1. Hosting on Heroku (7/3/2019)
-
+https://robinhoody.herokuapp.com/ 
 ## 2. New account creation, login, and guest/demo login (7/5/2019, 2days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
