@@ -7,17 +7,8 @@
           userame: 'fancybanker',
           name: 'Elliot Humph', 
        }, 
-      2: {
-          id: 2, 
-          username: 'harold', 
-          name: 'Ryan Mapa', 
-       },
-      3: {
-          id: 3, 
-          username: 'bronil',
-          name: 'Ronil Stach',
-      },
      companies: {
+      info:{
        1: {
            id: 1, 
            companyName: 'Tesla', 
@@ -43,8 +34,11 @@
                  devices, personal computers, and portable digital music players. It operates through the 
                  following geographical segments: Americas, Europe, Greater China, Japan, and Rest of Asia 
                  Pacific.',
-        },
-      watchlist:{
+          }
+       },
+       stocks: {...}
+       },
+      watchlists:{
         1: {
             id: 1, 
             companyId: 3, 
@@ -60,8 +54,7 @@
             companyId: 1, 
             userId: 1, 
         },
-    }ui: {
-    loading: true/false
+    }
   },
   errors: {
     login: ["Incorrect username/password combination"],
